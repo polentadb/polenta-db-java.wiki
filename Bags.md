@@ -1,5 +1,5 @@
 A bag is a set of rows without primary key. It's not possible to delete data from a bag, only insert to and select from.
-
+<pre>
 CREATE BAG [BAG_NAME] ([FIELD_NAME FIELD_TYPE], [FIELD_NAME FIELD_TYPE], ...) 
 
    Supported field types: STRING, INTEGER, DATE (YYYY-MM-DD), DOUBLE
@@ -11,3 +11,4 @@ SELECT [FIELD_NAME], [FIELD_NAME], ... FROM [BAG_NAME] WHERE [FIELD_NAME = VALUE
    Field names must be defined on select, "*" is not supported. WHERE and ORDER BY supports only one field.
 
 DROP [BAG_NAME]
+<pre>
