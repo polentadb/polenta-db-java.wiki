@@ -1,7 +1,7 @@
-Welcome to the Polenta wiki!
+#Welcome to the Polenta wiki!
 
-Running Polenta from command-line:
+##Running Polenta from command-line:
 
-   java -cp polenta-0.0.1-SNAPSHOT.jar com.polenta.db.Polenta --port=1010
+java -cp polenta-0.0.1-SNAPSHOT.jar com.polenta.db.Polenta --port=1010   
 
-   Default port: 3110
+Default port: 3110
