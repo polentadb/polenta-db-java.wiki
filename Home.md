@@ -2,6 +2,8 @@
 
 ###Running Polenta from command-line:
 
-java -cp polenta-0.0.1-SNAPSHOT.jar com.polenta.db.Polenta --port=1010   
+`java polenta.jar`
 
-Default port: 3110
+Polenta will, by default, listen to statements and commands on port 3110. It's possible to change it adding argument `--port` to execution command. Example:
+
+`java polenta.jar --port=1450`
